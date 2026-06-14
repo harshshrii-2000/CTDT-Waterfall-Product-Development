@@ -19,7 +19,6 @@ The Waterfall Model was used to plan the development lifecycle of the product.
 6. Maintenance
 
 ### Lucidchart Shareable Link
-Paste your Lucidchart link here:
 
 [https://lucid.app/](https://github.com/harshshrii-2000/CTDT-Waterfall-Product-Development)
 
