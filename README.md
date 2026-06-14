@@ -21,7 +21,7 @@ The Waterfall Model was used to plan the development lifecycle of the product.
 ### Lucidchart Shareable Link
 Paste your Lucidchart link here:
 
-[https://lucid.app/..............](https://lucid.app/..............)
+[https://lucid.app/](https://github.com/harshshrii-2000/CTDT-Waterfall-Product-Development)
 
 ### Student Details
 * **Name:** Harshit Shrivastav
@@ -30,4 +30,4 @@ Paste your Lucidchart link here:
 
 ### GitHub Repository Name
 **CTDT-Waterfall-Product-Development**
-[https://github.com/harshshrii-2000/CTDT-Waterfall-Product-Development](https://github.com/harshshrii-2000/CTDT-Waterfall-Product-Development)
+[https://github.comt](https://github.com/harshshrii-2000/CTDT-Waterfall-Product-Development)
